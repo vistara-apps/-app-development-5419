@@ -1,0 +1,125 @@
+import { Course, Credential, User } from '../types';
+
+export const mockUser: User = {
+  userId: '1',
+  walletAddress: '0x1234567890123456789012345678901234567890',
+  username: 'learner_dev',
+  profilePicUrl: 'https://api.dicebear.com/7.x/avataaars/svg?seed=learner',
+  createdCoursesIds: [],
+  earnedCredentialsIds: ['cred1', 'cred2'],
+  tokenBalance: 1250,
+};
+
+export const mockCourses: Course[] = [
+  {
+    courseId: '1',
+    title: 'Blockchain Fundamentals',
+    description: 'Master the core concepts of blockchain technology, from cryptographic principles to consensus mechanisms.',
+    creatorId: 'creator1',
+    tokenPrice: 50,
+    modules: [
+      {
+        moduleId: '1-1',
+        courseId: '1',
+        title: 'Introduction to Blockchain',
+        contentType: 'video',
+        contentData: { duration: '15 min', url: '#' },
+        order: 1,
+      },
+      {
+        moduleId: '1-2',
+        courseId: '1',
+        title: 'Cryptography Basics',
+        contentType: 'text',
+        contentData: { readTime: '20 min' },
+        order: 2,
+      },
+      {
+        moduleId: '1-3',
+        courseId: '1',
+        title: 'Knowledge Check',
+        contentType: 'quiz',
+        contentData: { questions: 5 },
+        order: 3,
+      },
+    ],
+    enrolledUsers: ['1'],
+    category: 'Blockchain',
+    level: 'Beginner',
+    estimatedTime: '2 hours',
+    thumbnail: 'https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=400&h=250&fit=crop&crop=center',
+  },
+  {
+    courseId: '2',
+    title: 'Smart Contract Development',
+    description: 'Learn to build and deploy smart contracts using Solidity and best security practices.',
+    creatorId: 'creator2',
+    tokenPrice: 100,
+    modules: [
+      {
+        moduleId: '2-1',
+        courseId: '2',
+        title: 'Solidity Basics',
+        contentType: 'video',
+        contentData: { duration: '25 min', url: '#' },
+        order: 1,
+      },
+      {
+        moduleId: '2-2',
+        courseId: '2',
+        title: 'Contract Security',
+        contentType: 'text',
+        contentData: { readTime: '30 min' },
+        order: 2,
+      },
+    ],
+    enrolledUsers: [],
+    category: 'Development',
+    level: 'Intermediate',
+    estimatedTime: '4 hours',
+    thumbnail: 'https://images.unsplash.com/photo-1551808525-51a94da548ce?w=400&h=250&fit=crop&crop=center',
+  },
+  {
+    courseId: '3',
+    title: 'DeFi Protocols Deep Dive',
+    description: 'Explore decentralized finance protocols, yield farming, and liquidity provisioning strategies.',
+    creatorId: 'creator3',
+    tokenPrice: 75,
+    modules: [
+      {
+        moduleId: '3-1',
+        courseId: '3',
+        title: 'DeFi Landscape',
+        contentType: 'video',
+        contentData: { duration: '20 min', url: '#' },
+        order: 1,
+      },
+    ],
+    enrolledUsers: [],
+    category: 'DeFi',
+    level: 'Advanced',
+    estimatedTime: '3 hours',
+    thumbnail: 'https://images.unsplash.com/photo-1640340434855-6084b1f4901c?w=400&h=250&fit=crop&crop=center',
+  },
+];
+
+export const mockCredentials: Credential[] = [
+  {
+    credentialId: 'cred1',
+    userId: '1',
+    courseId: '1',
+    issueDate: '2024-01-15',
+    isOnChain: true,
+    courseName: 'Blockchain Fundamentals',
+    issuer: 'SkillChain Academy',
+  },
+  {
+    credentialId: 'cred2',
+    userId: '1',
+    courseId: '2',
+    issueDate: '2024-02-20',
+    isOnChain: true,
+    courseName: 'Smart Contract Development',
+    issuer: 'SkillChain Academy',
+  },
+];

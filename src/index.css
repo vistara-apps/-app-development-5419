@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scroll bar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(210, 25%, 95%);
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(210, 25%, 75%);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(210, 25%, 65%);
+}
+
+/* Smooth transitions */
+* {
+  transition: all 200ms ease-out;
+}
+
+/* Custom button styles */
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-md font-semibold hover:bg-blue-600 transition-all duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface text-textPrimary border border-gray-200 px-6 py-3 rounded-md font-semibold hover:bg-gray-50 transition-all duration-200;
+  }
+  
+  .btn-accent {
+    @apply bg-accent text-white px-6 py-3 rounded-md font-semibold hover:bg-orange-500 transition-all duration-200;
+  }
+}
